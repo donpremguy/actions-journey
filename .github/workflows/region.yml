@@ -1,9 +1,0 @@
-name: repo variable
-on: push
-jobs:
-  pushdemo:
-    runs-on: ubuntu-latest
-    steps:
-      - name: var demo
-        run: echo "${{ vars.DEPLOY_REGION }}"
-
