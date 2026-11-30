@@ -1,8 +1,0 @@
-name: Label Test
-on: push
-jobs:
-  labels:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Formate Build
-        run: echo "${{ format('build-{0}-{1}', github.run_number, github.ref_name) }}"
