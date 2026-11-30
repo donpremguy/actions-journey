@@ -4,6 +4,6 @@ jobs:
   pushdemo:
     runs-on: ubuntu-release
     steps:
-      - name: var context
+      - name: var demo
         run: echo "${{ vars.DEPLOY_REGION }}"
 
