@@ -16,4 +16,4 @@ jobs:
             - uses: actions/download-artifact@v4
               with:
                 name: app-package
-            - run: test -f app .txt
+            - run: test -f app.txt
