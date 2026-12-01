@@ -1,0 +1,12 @@
+name: gated deploy
+on: push
+jobs:
+  maindeploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run tests
+        run: echo "Running Test"
+      - name: deploy
+        if: github.ref=='refs/head/main'
+        run: echo "Deploying app"
+
