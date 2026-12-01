@@ -6,7 +6,7 @@ jobs:
     steps:
       - name: set report.txt
         run: date > report.txt
-      - uses: actions/upload-artifcat@v4
+      - uses: actions/upload-artifact@v4
         with:
           name: build-report
           path: report.txt
