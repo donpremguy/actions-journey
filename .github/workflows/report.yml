@@ -10,4 +10,4 @@ jobs:
         with:
           name: build-report
           path: report.txt
-          retention: 5
+          retention-days: 5
