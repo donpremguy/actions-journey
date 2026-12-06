@@ -4,5 +4,7 @@ jobs:
     pp:
         runs-on: ubuntu-latest
         steps:
+            - name: Checkout again
+              uses: actions/checkout@v4
             - name: call reusable workflow
               uses: ./.github/workflows/checks.yml
