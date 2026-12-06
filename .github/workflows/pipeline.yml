@@ -1,0 +1,8 @@
+name: pipelin
+on: push
+jobs:
+    pp:
+        runs-on: ubuntu-latest
+        steps:
+            - name: call reusable workflow
+              uses: ./.github/workflows/checks.yml

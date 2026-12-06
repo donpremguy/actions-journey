@@ -1,0 +1,10 @@
+name: checks
+on: workflow_call
+jobs:
+    check:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout Code
+              uses: actions/checkout@v4
+            - name: test echo
+              run: echo date
