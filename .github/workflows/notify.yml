@@ -1,14 +1,19 @@
-name: Token Test
-on: 
-    workflow_call:
-        secrets:
-            NOTIFY_TOKEN:
-                required: true
+name: notify
+
+on:
+  workflow_call:
+    inputs:
+      environment:
+        required: true
+        type: string
+    secrets:
+      NOTIFY_TOKEN:
+        required: true
+
 jobs:
-    token:
-        runs-on: ubuntu-latest
-        steps:
-            - name: Checkout code
-              uses: actions/checkout@v4
-            - name: Echo Input
-              run: echo ${{ secrets.NOTIFY_TOKEN }}
+  notify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Echo environment
+        run: echo "Environment is ${{ inputs.environment }}"
