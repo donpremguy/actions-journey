@@ -3,3 +3,5 @@ on: push
 jobs:
     release:
         uses: ./.github/workflows/notify.yml
+        secrets:
+            NOTIFY_TOKEN: ${{ secrets.NOTIFY_TOKEN }}
