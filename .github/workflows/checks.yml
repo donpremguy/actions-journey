@@ -1,10 +1,15 @@
 name: checks
-on: workflow_call
+
+on:
+  workflow_call:
+
 jobs:
-    check:
-        runs-on: ubuntu-latest
-        steps:
-            - name: Checkout Code
-              uses: actions/checkout@v4
-            - name: test echo
-              run: echo date
+  checks:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Echo
+        run: echo "Checks workflow running"
