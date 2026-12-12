@@ -7,4 +7,4 @@ jobs:
             - uses: actions/checkout@v4
             - uses: ./.github/actions/announce
               with:
-                app_name: pixelpost
+                app-name: pixelpost

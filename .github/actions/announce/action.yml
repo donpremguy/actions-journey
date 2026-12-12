@@ -1,7 +1,7 @@
 name: Action with input
 description: Action with inputs
 inputs:
-  app_name:
+  app-name:
     description: Application name
     required: true
   environment:
