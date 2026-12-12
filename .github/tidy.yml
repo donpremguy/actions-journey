@@ -1,0 +1,16 @@
+name: Guardrail-Status Demo
+on: push
+concurrecny:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  tidy:
+    runs-on: ubuntu-latest
+    timeout-mminutes: 5
+    steps:
+      - name: Checkout Repo
+        uses: actions/checkout@v4
+      - name: List files in repo
+        run: ls -lrth
+      - name: Add status to README.md
+        run: echo "![ci](https://github.com/donpremguy/actions-journey/actions/workflows/tidy.yml/badge.svg)"
