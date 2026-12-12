@@ -12,5 +12,3 @@ jobs:
         uses: actions/checkout@v4
       - name: List files in repo
         run: ls -lrth
-      - name: Add status to README.md
-        run: echo "![ci](https://github.com/donpremguy/actions-journey/actions/workflows/tidy.yml/badge.svg)" >> README.md
