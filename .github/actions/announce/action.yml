@@ -1,0 +1,15 @@
+name: Action with input
+description: Action with inputs
+inputs:
+  app_name:
+    description: Application name
+    required: true
+  environment:
+    description: Environment Name
+    required: false
+    default: staging
+runs:
+  using: composite
+  steps:
+    - run: echo "Building ${{ inputs.app-name }} for ${{ inputs.environment }}"
+      shell: bash
